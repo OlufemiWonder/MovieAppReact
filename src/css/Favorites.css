@@ -1,0 +1,38 @@
+.favorites {
+  padding: 2rem;
+  width: 100%;
+}
+
+.favorites h2 {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  /* Cinematic text shadow */
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 600px;
+  box-shadow: var(--shadow-sm);
+}
+
+.favorites-empty h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  text-shadow: none;
+}
+
+.favorites-empty p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+
